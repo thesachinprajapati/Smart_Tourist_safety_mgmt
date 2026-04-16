@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895204023773",
+    "project_id": "tourist-helper-kaps",
+    "storage_bucket": "tourist-helper-kaps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895204023773:android:8afccb881befd6dbdf6a34",
+        "android_client_info": {
+          "package_name": "com.example.tourist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeZQ6oUBkKLoKYo6y-dYcAu5XPWScZbZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
